@@ -1,12 +1,12 @@
-
+import { Link } from "react-router-dom";
 function Encabezado() {
   return (
     <>
         <header className="encabezado">
             <nav className="menu">
-                <a href="">Agregar al Producto</a>
-                <a href="">Ver Productos</a>
-                <a href="">Login</a>
+                <Link to="/">Home</Link>
+                <Link to="/VerProducto">Ver Productos</Link>
+                <Link to="/AgregarProducto">Agregar Productos </Link>
             </nav>
         </header>
     </>
